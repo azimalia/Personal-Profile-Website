@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Lily Sabetta</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body class="projects">
+    <script src="https://kit.fontawesome.com/ff1794f1c2.js" crossorigin="anonymous"></script>
+
+    <!-- Navbar -->
+    <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Lily Sabetta</a>
+            <ul class="nav nav-tabs">
+                <li class="nav-item">
+                    
+                    <a class="nav-link" aria-current="page" href="/index"><i class="fa-solid fa-house-user"></i>Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/about"><i class="fa-solid fa-circle-info"></i>About Me</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="/portfolio"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="fa-solid fa-person-walking"></i>Interests</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/gallery"><i class="fa-solid fa-camera"></i>Photo Gallery</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="projects-text">
+
+    </div>
+    <h1>
+        WayVale Demo
+    </h1>
+    <p>
+        I created a top-down action RPG demo in Unity with combat and boss fights. 
+        This project took around a month and was my first experience with game
+        development as well as programming in C#.
+        Overall, it was a very fun experience as well as one that helped me learn alot.
+        Click on the download button below to try it yourself!
+
+    </p>
+    <div class="images">
+        <%= image_tag "portfolio/wayvaleimg1.png", alt: "wayvale", class: "rounded" %>
+    </div>
+
+    <div class="d-grid gap-2">
+        <a class="btn btn-primary" href="https://azimalia.itch.io/wayvale-pc-demo" role="button">Download Here</button>
+    </div>
+
+    </body>
+</html>

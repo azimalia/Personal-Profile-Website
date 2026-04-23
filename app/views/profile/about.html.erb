@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lily Sabetta</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+  <body class="about">
+    <script src="https://kit.fontawesome.com/ff1794f1c2.js" crossorigin="anonymous"></script>
+
+    <!-- Navbar -->
+    <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Lily Sabetta</a>
+            <ul class="nav nav-tabs">
+                <li class="nav-item">
+                    
+                    <a class="nav-link" aria-current="page" href="/"><i class="fa-solid fa-house-user"></i>Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="/about"><i class="fa-solid fa-circle-info"></i>About Me</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/portfolio"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="fa-solid fa-person-walking"></i>Interests</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/gallery"><i class="fa-solid fa-camera"></i>Photo Gallery</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>About Me</h1>
+            
+        <%= image_tag "me-pics/baby.JPG", class: "rounded float-end me-4" %>
+        <div class="row row-cols-1 gy-3">
+            <div class="col">
+                I was born on November 24th, 2003 in Jianxi Province in China. When I was about one year-old, 
+                I was adopted and brought to the East Haddam, Connecticut. Since then, I've lived here my whole life.
+            </div>
+            <div class="col">
+                Growing up I loved to read. You could always find me with my nose buried in a book. I also loved to
+                play soccer. I played on a travel team for my town for numerous years and really enjoyed it.
+            </div>
+            <div class="col">
+                Skipping ahead, I went to highschool in New London - The Williams School. It is actually
+                right on Connecticut College campus! During highschool I played a lot of sports. Soccer, basketball,
+                and lacrosse specifically. It was during this time when I discovered my love for the sciences
+                and learning about technology.
+            </div>
+            <div class="col">
+                Now I am focusing on graduating college with a computer science degree. I will most likely
+                pursue a master's degree after I graduate. For now though, I like focusing on what is in front
+                of me and taking life one step at a time.
+            </div>
+        </div>
+        
+        </div>
+</html>

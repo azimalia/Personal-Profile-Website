@@ -1,0 +1,84 @@
+.home .card {
+    margin: 50px;
+    width: 20rem;
+    background-color: #fdf5e6;
+}
+
+.home img {
+    margin-top: 20px;
+    width: 30rem;
+    height: auto;
+}
+
+body.home {
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #d52d2b, #8e7cc3);
+}
+
+body.home> :not(nav):not(.card) {
+    margin: 50px;
+    font-size: 25px;
+}
+
+.home h1 {
+    font-size: 50px !important;
+    font-family: cursive;
+}
+
+body.about {
+    min-height: 100vh;
+    background: linear-gradient(#ece0d1, #967259);
+}
+
+.about img {
+    width: 10rem;
+    height: auto;
+}
+
+.home .alert {
+    width: 40%;
+}
+
+.projects p {
+    margin: 50px;
+}
+
+.projects .projects-text h1 {
+    font-size: 50px !important;
+    margin: 50px;
+    font-family: cursive;
+}
+
+.projects .btn {
+    margin: 50px;
+}
+
+.projects img {
+    width: 60%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+body.projects {
+    background: linear-gradient(#a53f3f, #620808);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+}
+
+.projects h1 {
+    margin: 100px;
+}
+
+.projects p {
+    font-size: 24px;
+}
+
+.projects h2 {
+    text-align: center;
+}
+
+.projects .carousel-item img {
+    max-height: 500px;
+    object-fit: contain;
+}

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Lily Sabetta</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body class="projects">
+    <script src="https://kit.fontawesome.com/ff1794f1c2.js" crossorigin="anonymous"></script>
+
+    <!-- Navbar -->
+    <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Lily Sabetta</a>
+            <ul class="nav nav-tabs">
+                <li class="nav-item">
+                    
+                    <a class="nav-link" aria-current="page" href="/"><i class="fa-solid fa-house-user"></i>Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/about"><i class="fa-solid fa-circle-info"></i>About Me</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/portfolio"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="fa-solid fa-person-walking"></i>Interests</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="/gallery"><i class="fa-solid fa-camera"></i>Photo Gallery</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <h1>
+        Photo Gallery
+    </h1>
+
+    <p>
+        About 2 years ago I went on a 3 month long trip abroad with a group of 18 people.
+        It was one of the most transformative periods of my life and I love to share
+        pictures of my adventures. I went to Australia, Thailand, and Japan. Here are some pictures from each
+        country. Enjoy!
+    </p>
+    <h2>
+        Australia
+    </h2>
+
+    <div id="australiaCarousel" class="carousel slide mb-5">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <%= image_tag "aus-pics/aus1.jpeg", alt: "aus1", class: "rounded" %>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "aus-pics/aus2.jpeg", alt: "aus2", class: "rounded" %>
+            </div>
+            
+            <div class="carousel-item">
+                <%= image_tag "aus-pics/aus4.jpeg", alt: "aus4", class: "rounded" %>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "aus-pics/aus5.jpeg", alt: "aus5", class: "rounded" %>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "aus-pics/aus6.jpeg", alt: "aus6", class: "rounded" %>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "aus-pics/aus7.jpeg", alt: "aus7", class: "rounded" %>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "aus-pics/aus8.jpeg", alt: "aus8", class: "rounded" %>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "aus-pics/aus9.jpeg", alt: "aus9", class: "rounded" %>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#australiaCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#australiaCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+        </div>
+
+        <h2>
+            Thailand
+        </h2>
+
+        <div id="thailandCarousel" class="carousel slide mb-5">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <%= image_tag "thai-pics/thai1.JPEG", alt: "thai1", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai2.jpeg", alt: "thai2", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai3.jpeg", alt: "thai3", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai4.jpeg", alt: "thai4", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai5.jpeg", alt: "thai5", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai6.jpeg", alt: "thai6", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai7.jpeg", alt: "thai7", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai8.jpeg", alt: "thai8", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai9.jpeg", alt: "thai9", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai10.jpeg", alt: "thai10", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "thai-pics/thai11.jpeg", alt: "thai11", class: "rounded" %>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#thailandCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#thailandCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+            </div>
+
+        <h2>
+            Japan
+        </h2>
+
+        <div id="japanCarousel" class="carousel slide mb-5">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <%= image_tag "jap-pics/jap1.jpeg", alt: "jap1", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap2.jpeg", alt: "jap2", class: "rounded" %>
+                </div>
+                
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap3.jpeg", alt: "jap3", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap4.jpeg", alt: "jap4", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap5.jpeg", alt: "jap5", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap6.jpeg", alt: "jap6", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap7.jpeg", alt: "jap7", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap8.jpeg", alt: "jap8", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap9.jpeg", alt: "jap9", class: "rounded" %>
+                </div>
+                <div class="carousel-item">
+                    <%= image_tag "jap-pics/jap10.jpeg", alt: "jap10", class: "rounded" %>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#japanCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#japanCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+            </div>
+
+    </body>
+</html>

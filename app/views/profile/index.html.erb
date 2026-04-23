@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lily Sabetta</title>
+    
+
+  </head>
+  <body class="home">
+    <script src="https://kit.fontawesome.com/ff1794f1c2.js" crossorigin="anonymous"></script>
+
+    <!-- Navbar -->
+    <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Lily Sabetta</a>
+            <ul class="nav nav-tabs">
+                <li class="nav-item">
+                    
+                    <a class="nav-link active" aria-current="page" href="/"><i class="fa-solid fa-house-user"></i>Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/about"><i class="fa-solid fa-circle-info"></i>About Me</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/portfolio"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="fa-solid fa-person-walking"></i>Interests</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/gallery"><i class="fa-solid fa-camera"></i>Photo Gallery</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <%= image_tag "me-pics/main.png", alt: "rss feed", class: "rounded float-end me-4" %>
+
+    <h1>Lily Sabetta</h1>
+
+    <div class="alert alert-info" role="alert">
+        Click on the tabs to explore the pages.
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-md-8 col-12">
+                Hi! My name is Lily Sabetta and I’m a computer science student 
+                who enjoys learning about technology, programming, 
+                and how software works behind the scenes. 
+            </div>
+            <div class="col-lg-6 col-md-8 col-12">
+                This website is a simple personal profile where you can learn a little more about me, 
+                my interests, and some of the projects I’ve worked on. 
+                Use the navigation above to explore the different pages and learn more. 
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Button trigger modal -->
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+    Contact Me
+    </button>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Contact</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>lily.sabetta@gmail.com</p>
+                <p>(860)807-5183</p>
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    
+  </body>
+</html>
